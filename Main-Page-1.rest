@@ -1,0 +1,18 @@
+Welcome to the SolRadPiTruck wiki!
+
+Rasberry Pi will provide the following:
+Base Linux system
+Wi-Fi connectivity
+GPIO addons include
+
+ADC
+I2C Based RTC
+I2C Based Tempriture/Humidity
+
+1.0 Features
+
+Monitor DC Voltages
+Monitor Digital Inputs
+Monitor Switch status
+Display above on Charicter LCD
+
