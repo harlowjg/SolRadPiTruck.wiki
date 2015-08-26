@@ -1,4 +1,4 @@
-=Welcome to the SolRadPiTruck wiki!
+Welcome to the SolRadPiTruck wiki!
 
 Rasberry Pi will provide the following:
 Base Linux system
